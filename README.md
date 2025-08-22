@@ -86,7 +86,7 @@ docker build -t task-manager-app .
 
 Run the Docker container:
 
-docker run -p 8080:80 task-manager-app
+docker run  task-manager-app
 
 Access the application:
 Open your browser and navigate to http://localhost:8080.
