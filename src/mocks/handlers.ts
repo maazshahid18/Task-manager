@@ -24,7 +24,6 @@ let users = [{ username: 'test', password: 'test123' }];
 
 
 export const handlers = [
-  // --- Auth Handlers (unchanged) ---
   http.post('/signup', async ({ request }) => {
     const { username, password } = await request.json() as any;
     if (users.find(user => user.username === username)) {
@@ -44,9 +43,7 @@ export const handlers = [
     }
   }),
 
-  // --- Task Handlers (Now using localStorage) ---
-
-  // Handles a GET /tasks request
+ 
   http.get('/tasks', () => {
     const tasks = getTasksFromStorage();
     return HttpResponse.json(tasks);
